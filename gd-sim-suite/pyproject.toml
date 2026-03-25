@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gd-sim-suite"
+version = "0.2.0"
+description = "Source-grounded analytical Geometry Dash simulator, solver, and desktop viewer"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "OpenAI ChatGPT"}]
+
+[project.scripts]
+gdsim-desktop = "gdsim_app.main:main"
+
+[tool.setuptools.packages.find]
+include = ["gdsim*", "gdsim_app*"]
